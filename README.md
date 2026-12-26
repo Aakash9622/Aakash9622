@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Aakash Sharma
 
-<!--
-**Aakash9622/Aakash9622** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech graduate in CSE (AI & ML), based in Mumbai, looking for entry-level machine learning, Python and data roles.
 
-Here are some ideas to get you started:
+**Tools:** Python, SQL, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Jupyter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- [Customer Churn Prediction](https://github.com/Aakash9622/customer-churn-prediction)
+- [Bank Term Deposit Prediction](https://github.com/Aakash9622/bank-term-deposit-prediction)
+- [Machine Learning Practice](https://github.com/Aakash9622/ml-case-studies)
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/aakash-sharma-3a3971232/) · aakash.business29@gmail.com
