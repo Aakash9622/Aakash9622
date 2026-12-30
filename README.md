@@ -6,7 +6,7 @@ B.Tech graduate in CSE (AI & ML), based in Mumbai, looking for entry-level machi
 
 ### Projects
 - [Customer Churn Prediction](https://github.com/Aakash9622/customer-churn-prediction)
-- [Bank Term Deposit Prediction](https://github.com/Aakash9622/bank-term-deposit-prediction)
+- [Bank Term Deposit Prediction](https://github.com/Aakash9622/Bank-Customer-Service-Prediction)
 - [Machine Learning Practice](https://github.com/Aakash9622/ml-case-studies)
 
 ### Contact
