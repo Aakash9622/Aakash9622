@@ -10,4 +10,4 @@ B.Tech graduate in CSE (AI & ML), based in Mumbai, looking for entry-level machi
 - [Machine Learning Practice](https://github.com/Aakash9622/ml-case-studies)
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/aakash-sharma-3a3971232/) · aakash.business29@gmail.com
+[LinkedIn](https://www.linkedin.com/in/aakash-sharma-3a3971232/) · aakash9622@gmail.com
